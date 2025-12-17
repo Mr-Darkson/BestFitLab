@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Work\\Eco.Framework\\Eco.Lab4\\MySimpleEcoOS\\AssemblyFiles\\EcoOS\\aarch64_gcc_13_2_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB6F84BB-F6B7-41D7-9211-5DEA2567C110}|MySimpleEcoOS.vcxproj|E:\\Work\\Eco.Framework\\Eco.Lab4\\MySimpleEcoOS\\SourceFiles\\MySimpleEcoOS.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MySimpleEcoOS.c",
+              "DocumentMoniker": "E:\\Work\\Eco.Framework\\Eco.Lab4\\MySimpleEcoOS\\SourceFiles\\MySimpleEcoOS.c",
+              "RelativeDocumentMoniker": "..\\..\\..\\SourceFiles\\MySimpleEcoOS.c",
+              "ToolTip": "E:\\Work\\Eco.Framework\\Eco.Lab4\\MySimpleEcoOS\\SourceFiles\\MySimpleEcoOS.c",
+              "RelativeToolTip": "..\\..\\..\\SourceFiles\\MySimpleEcoOS.c",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAEsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-12-16T13:46:10.146Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
